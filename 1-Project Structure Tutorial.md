@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 
 This tutorial is intended to organize a multi-phase GitHub project using submodules. It covers setting up individual repositories for different project parts (assets, backend, frontend) and linking them through a central repository for better management and clarity.
 
@@ -14,15 +14,11 @@ To follow this tutorial, it’s best to have at least the following:
 > [!note]
 > Any CLI commands added to this document were created following **Windows Powershell** standards - small changes may be necessary on them if you are using a different terminal. Also, keep in mind that my code editor of choice is **VsCode**, so any screenshots displayed here are from this code editor - so a few things may be different on your UI, depending both on the code editor of your choice and the extensions installed!
 
-<hr>
-
 ## Motivation
 
 After a quick conversation about organizing a GitHub project, [@mazal](https://github.com/studentiyot) suggested creating this tutorial.
 
 We discussed this on a community Discord Server and then moved to a screen share session, during which I gave @mazal a quick overview of how I organize my Git repositories.
-
-<hr>
 
 ## Quick Overview
 
@@ -31,8 +27,6 @@ Below, I'll name a few things to help us understand the terminology I will use i
 1. **Git** - a source control system where you can track, revert, and commit changes to your folders/files
 1. **Repository** - a folder which is being **tracked** by **Git** (this one can be created locally - your computer) or online
 1. **GitHub** - one of the various online Git hosting providers where you can save (push) your repository’s files.
-
-<hr>
 
 ## The Problem vs. The Solution
 
@@ -185,8 +179,6 @@ Before proceeding, let’s break down the diagram by "linking" the items represe
    This repository will store references to its “children repositories” just as the folders related to it are “children folders” for the project folder on our local machine.
 1. "**Pushes to**" makes relation to the push (upload) process responsible for sending the files to GitHub
 1. "**References**" indicates that the particular file mentioned above will contain a reference to the individual repository and incorporate that reference as a link to the actual last pushed commit of each one of the individual repositories
-
-<hr>
 
 ## What to do next?
 
